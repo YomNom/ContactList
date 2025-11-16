@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ContactList.MainPage"
+             xmlns:vm="clr-namespace:ContactList.Models.ViewModels"
+             x:DataType="vm:ContactListViewModel"
+             Title="Add Contact">
+    <VerticalStackLayout Padding="10" Spacing="10" Margin="15">
+        <Entry x:Name="firstName" Placeholder="First Name" Text="{Binding Contact.FirstName}"/>
+        <Entry x:Name="lastName" Placeholder="Last Name" Text="{Binding Contact.LastName}"/>
+        <Entry x:Name="email" Placeholder="Email" Text="{Binding Contact.Email}"/>
+        <Entry x:Name="phoneNumber" Placeholder="Phone Number" Text="{Binding Contact.PhoneNumber}"/>
+        <Entry x:Name="description" Placeholder="Description of Contact" Text="{Binding Contact.Description}"/>
+        <Button x:Name="addButton" Text="Save Contact" Command="{Binding AddCommand}"/>
+        <Button Text="View Contact List" Clicked="Button_Clicked"/>
+    </VerticalStackLayout>
+</ContentPage>

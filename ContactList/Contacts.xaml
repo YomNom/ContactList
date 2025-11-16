@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ContactList.Contacts"
+             xmlns:vm="clr-namespace:ContactList.Models.ViewModels"
+             xmlns:models="clr-namespace:ContactList.Models"
+             x:DataType="vm:ContactListViewModel"
+             Title="Contacts">
+    <ListView x:Name="Lv"  ItemsSource="{Binding Contact_list}" ItemTapped="Lv_ItemTapped" Margin="15">
+        <ListView.ItemTemplate>
+            <DataTemplate x:DataType="{x:Type models:Contact}">
+                <TextCell 
+                    Text="{Binding FirstName}" 
+                    Detail="{Binding LastName}"/>
+            </DataTemplate>
+        </ListView.ItemTemplate>
+    </ListView>
+</ContentPage>

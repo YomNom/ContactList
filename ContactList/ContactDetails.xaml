@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ContactList.ContactDetails"
+             xmlns:vm="clr-namespace:ContactList.Models.ViewModels"
+             NavigationPage.HasNavigationBar="False"
+             x:DataType="vm:ContactDetailViewModel">
+    <VerticalStackLayout Margin="15">
+        <TableView Intent="Data">
+            <TableRoot>
+                <TableSection Title="Contact Information">
+                    <TextCell Text="First Name" Detail="{Binding Contact.FirstName}"/>
+                    <TextCell Text="Last Name" Detail="{Binding Contact.LastName}"/>
+                    <TextCell Text="Email" Detail="{Binding Contact.Email}"/>
+                    <TextCell Text="Phone Number" Detail="{Binding Contact.PhoneNumber}"/>
+                    <TextCell Text="Description" Detail="{Binding Contact.Description}"/>
+                </TableSection>
+            </TableRoot>
+        </TableView> 
+    </VerticalStackLayout>
+</ContentPage>
